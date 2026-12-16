@@ -1,4 +1,9 @@
-# MadarVo
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/madarvo-wordmark-dark.png">
+    <img alt="MadarVo" src="assets/madarvo-wordmark-light.png" width="320">
+  </picture>
+</p>
 
 **Operations in sync.** · **عملياتك بتناغم تام.**
 
